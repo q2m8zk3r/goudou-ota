@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "3.29",
-  "url": "http://8.217.91.79:8099/gd-3.29.apk",
+  "versionCode": 33,
+  "versionName": "3.30",
+  "url": "http://8.217.91.79:8099/gd-3.30.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.29.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.29.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.29.apk"
+    "http://8.217.91.79:8099/gd-3.30.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.30.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.30.apk"
   ],
-  "notes": "发现页新增「分类」：语种/风格/场景/情感/主题 五组标签，按标签拉真实歌单；推荐/分类/榜单 三段切换"
+  "notes": "修「设置音源」点了没反应（Activity 没在清单里注册，异常被静默吞掉）；底栏换成 myMusic 的浮动药丸+选中实心图标+浅红指示器；队列拖动不再断手"
 }
