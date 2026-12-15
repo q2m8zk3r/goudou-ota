@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.24",
-  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.24.apk",
-  "notes": "底栏精简为 4 个入口（发现/我的/本地/更多），每日推荐改为二级页；接入 5sing 音源（翻唱、古风、冷门曲），取源链扩到 11 步"
+  "versionCode": 28,
+  "versionName": "3.25",
+  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.25.apk",
+  "notes": "播放队列支持按住拖动排序、清空、随机/顺序切换；新增「选择音源」抽屉（逐平台检测、点哪个用哪个）；歌单详情改成大封面版"
 }
