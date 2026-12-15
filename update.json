@@ -1,6 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "3.25",
-  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.25.apk",
-  "notes": "播放队列支持按住拖动排序、清空、随机/顺序切换；新增「选择音源」抽屉（逐平台检测、点哪个用哪个）；歌单详情改成大封面版"
+  "versionCode": 29,
+  "versionName": "3.26",
+  "url": "http://8.217.91.79:8099/gd-3.26.apk",
+  "mirrors": [
+    "http://8.217.91.79:8099/gd-3.26.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.26.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.26.apk"
+  ],
+  "notes": "更新包改走自有服务器（实测 2MB/s，原来 100KB/s）；搜索一次聚合网易/酷我/酷狗/咪咕/5sing"
 }
