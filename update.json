@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "3.30",
-  "url": "http://8.217.91.79:8099/gd-3.30.apk",
+  "versionCode": 34,
+  "versionName": "3.31",
+  "url": "http://8.217.91.79:8099/gd-3.31.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.30.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.30.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.30.apk"
+    "http://8.217.91.79:8099/gd-3.31.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.31.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.31.apk"
   ],
-  "notes": "修「设置音源」点了没反应（Activity 没在清单里注册，异常被静默吞掉）；底栏换成 myMusic 的浮动药丸+选中实心图标+浅红指示器；队列拖动不再断手"
+  "notes": "QQ音乐/酷狗歌单接上（推荐+详情真能点进去，酷我歌单接口要签名暂不支持）；播放全部/点歌恢复按歌单顺序；播放队列拖动后点行点错歌已修"
 }
