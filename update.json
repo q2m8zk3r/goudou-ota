@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "3.12",
-  "url": "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.12.apk",
-  "notes": "1. 修复部分歌曲只播 30 秒：多音源自动换源，试听片段自动换完整版；\n2. 新增「检查更新」，以后直接在应用内升级；\n3. 歌单与歌曲列表补上专辑封面；\n4. 更新下载支持多节点自动重试。"
+  "versionCode": 16,
+  "versionName": "3.13",
+  "url": "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.13.apk",
+  "notes": "修复VIP歌整链拿不到地址：酷狗换songsearch新接口、全曲镜像前置并加大超时"
 }
