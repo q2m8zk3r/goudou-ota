@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.21",
-  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.21.apk",
-  "notes": "更新下载提速：多节点并发测速，自动用最快的那个（不再死磕 GitHub raw 的 100KB/s）"
+  "versionCode": 25,
+  "versionName": "3.22",
+  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.22.apk",
+  "notes": "新增咪咕免登音源（网易 VIP 的歌多半能直接出全曲）＋换源链扩到 9 步"
 }
