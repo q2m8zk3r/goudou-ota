@@ -1,11 +1,11 @@
 {
-  "versionCode": 34,
-  "versionName": "3.31",
-  "url": "http://8.217.91.79:8099/gd-3.31.apk",
+  "versionCode": 35,
+  "versionName": "3.32",
+  "url": "http://8.217.91.79:8099/gd-3.32.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.31.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.31.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.31.apk"
+    "http://8.217.91.79:8099/gd-3.32.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.32.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.32.apk"
   ],
-  "notes": "QQ音乐/酷狗歌单接上（推荐+详情真能点进去，酷我歌单接口要签名暂不支持）；播放全部/点歌恢复按歌单顺序；播放队列拖动后点行点错歌已修"
+  "notes": "歌单页照 myMusic 重排：平台胶囊改淡紫选中态、推荐/分类/榜单带图标分段、随便听听渐变卡、编辑推荐整宽大图压字、为你推荐横向行卡带直接开播按钮；底栏首个 tab 改名「歌单」"
 }
