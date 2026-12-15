@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.19",
-  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.19.apk",
-  "notes": "修好第一下点不动：候选链跑空时真正进第二轮（关探针直连）＋探针误杀的地址也交出去试一次，不再第一下就跳歌"
+  "versionCode": 23,
+  "versionName": "3.20",
+  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.20.apk",
+  "notes": "歌单自动同步：曲目拉全（142/90 首不再只显示前几首）＋我页可一键同步网易歌单，新建的自动进来"
 }
