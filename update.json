@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "3.26",
-  "url": "http://8.217.91.79:8099/gd-3.26.apk",
+  "versionCode": 30,
+  "versionName": "3.27",
+  "url": "http://8.217.91.79:8099/gd-3.27.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.26.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.26.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.26.apk"
+    "http://8.217.91.79:8099/gd-3.27.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.27.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.27.apk"
   ],
-  "notes": "更新包改走自有服务器（实测 2MB/s，原来 100KB/s）；搜索一次聚合网易/酷我/酷狗/咪咕/5sing"
+  "notes": "修播放页取源线程崩溃（未捕获异常）；音源抽屉挪到长按「设置音源」；发现页改成 myMusic 那套：平台切换条＋随便听听＋双列大图推荐＋换一批；崩溃日志落盘"
 }
