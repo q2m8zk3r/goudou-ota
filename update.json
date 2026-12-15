@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "3.27",
-  "url": "http://8.217.91.79:8099/gd-3.27.apk",
+  "versionCode": 31,
+  "versionName": "3.28",
+  "url": "http://8.217.91.79:8099/gd-3.28.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.27.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.27.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.27.apk"
+    "http://8.217.91.79:8099/gd-3.28.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.28.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.28.apk"
   ],
-  "notes": "修播放页取源线程崩溃（未捕获异常）；音源抽屉挪到长按「设置音源」；发现页改成 myMusic 那套：平台切换条＋随便听听＋双列大图推荐＋换一批；崩溃日志落盘"
+  "notes": "发现页照 myMusic 歌单页重排：大标题+副标题、平台切换条、推荐/榜单分段、随便听听、编辑推荐双列大图；修崩溃兜底"
 }
