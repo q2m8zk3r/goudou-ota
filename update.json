@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "3.14",
-  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.14.apk",
-  "notes": "拿不到完整版自动跳下一首，不再卡住"
+  "versionCode": 19,
+  "versionName": "3.16",
+  "url": "https://raw.githubusercontent.com/q2m8zk3r/goudou-ota/main/gd-3.16.apk",
+  "notes": "预置苟豆咖啡两张歌单＋「我的」支持粘贴链接导入歌单；操作面板新增设置音源"
 }
