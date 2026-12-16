@@ -1,11 +1,11 @@
 {
-  "versionCode": 55,
-  "versionName": "3.52",
-  "url": "http://8.217.91.79:8099/gd-3.52.apk",
+  "versionCode": 56,
+  "versionName": "3.53",
+  "url": "http://8.217.91.79:8099/gd-3.53.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.52.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.52.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.52.apk"
+    "http://8.217.91.79:8099/gd-3.53.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.53.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.53.apk"
   ],
-  "notes": "通知栏加「关闭」按钮，可按 × 停掉播放并移除通知；通知不再强制常驻"
+  "notes": "起播提速：服务器已缓存的歌直接吃本地直链（列表接口带文件，零请求秒开）；QQ 取流修双 mid 路径，播完一首不再卡下一首；探针超时 15s 降到 6s"
 }
