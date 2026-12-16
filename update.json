@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "3.34",
-  "url": "http://8.217.91.79:8099/gd-3.34.apk",
+  "versionCode": 38,
+  "versionName": "3.35",
+  "url": "http://8.217.91.79:8099/gd-3.35.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.34.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.34.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.34.apk"
+    "http://8.217.91.79:8099/gd-3.35.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.35.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.35.apk"
   ],
-  "notes": "一轮全量自查：播放页的「播放列表」也改成真队列页（原来那层弹窗同样会 OOM）；修关播放页后迷你条不再刷新的监听被误清；修空歌单点播放会崩；修搜索旧结果覆盖新结果；更多页加音源设置/崩溃记录/清图缓存"
+  "notes": "起播提速：多路音源并发竞速（约2秒出声）；修错歌/死链缓存"
 }
