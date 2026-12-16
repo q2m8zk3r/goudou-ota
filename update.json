@@ -7,5 +7,5 @@
     "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.42.apk",
     "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.42.apk"
   ],
-  "notes": "QQ接口改走8099端口，搜索显示各库条数与错误原因"
+  "notes": "QQ接口并入8099端口；搜索栏显示各库条数与失败原因"
 }
