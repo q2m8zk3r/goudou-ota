@@ -1,11 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "3.43",
-  "url": "http://8.217.91.79:8099/gd-3.43.apk",
+  "versionCode": 47,
+  "versionName": "3.44",
+  "url": "http://8.217.91.79:8099/gd-3.44.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.43.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.43.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.43.apk"
+    "http://8.217.91.79:8099/gd-3.44.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.44.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.44.apk"
   ],
-  "notes": "修 ok 字段解析（老Android optBoolean 不认 1），QQ搜索与取流真正生效"
+  "notes": "音源面板改用统一底部面板修显示异常；新增QQ音乐优先/咪咕优先"
 }
