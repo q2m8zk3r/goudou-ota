@@ -1,11 +1,11 @@
 {
-  "versionCode": 58,
-  "versionName": "3.55",
-  "url": "http://8.217.91.79:8099/gd-3.55.apk",
+  "versionCode": 59,
+  "versionName": "3.56",
+  "url": "http://8.217.91.79:8099/gd-3.56.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.55.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.55.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.55.apk"
+    "http://8.217.91.79:8099/gd-3.56.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.56.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.56.apk"
   ],
-  "notes": "全站换 Spotify 暗色皮肤（#121212 底 + 卡片 + 白粗标题 + 红色圆播放键）；歌手页照 Spotify artist 页重做（大图水印 + 29sp 名字 + 圆播放键）；播放页这次没动，保持原样"
+  "notes": "默认白色皮肤；设置里新增暗黑模式开关，点了才变 Spotify 暗色"
 }
