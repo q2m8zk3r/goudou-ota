@@ -1,11 +1,11 @@
 {
-  "versionCode": 65,
-  "versionName": "3.62",
-  "url": "http://8.217.91.79:8099/gd-3.62.apk",
+  "versionCode": 66,
+  "versionName": "3.63",
+  "url": "http://8.217.91.79:8099/gd-3.63.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.62.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.62.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.62.apk"
+    "http://8.217.91.79:8099/gd-3.63.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.63.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.63.apk"
   ],
-  "notes": "新增导入外部歌单（链接/文字/图片/本地）；支持酷狗歌单；补赵雷、邓紫棋歌曲"
+  "notes": "选音源抽屉：服务器缓存改为苟豆音乐，可播放改为真实查询曲库缓存"
 }
