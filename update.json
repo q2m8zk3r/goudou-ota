@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "3.45",
-  "url": "http://8.217.91.79:8099/gd-3.45.apk",
+  "versionCode": 50,
+  "versionName": "3.47",
+  "url": "http://8.217.91.79:8099/gd-3.47.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.45.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.45.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.45.apk"
+    "http://8.217.91.79:8099/gd-3.47.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.47.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.47.apk"
   ],
-  "notes": "QQ曲库搜索翻页吃满600首；QQ歌曲支持下载与歌词"
+  "notes": "服务器缓存直连（听过的歌自动落盘，播放/下载秒开）；歌手页；音源面板修好；周杰伦全量补齐"
 }
