@@ -1,11 +1,11 @@
 {
-  "versionCode": 41,
-  "versionName": "3.38",
-  "url": "http://8.217.91.79:8099/gd-3.38.apk",
+  "versionCode": 42,
+  "versionName": "3.39",
+  "url": "http://8.217.91.79:8099/gd-3.39.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.38.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.38.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.38.apk"
+    "http://8.217.91.79:8099/gd-3.39.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.39.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.39.apk"
   ],
-  "notes": "起播再提速：直链落盘缓存6小时+列表/下一首后台预解析，点开就响"
+  "notes": "接自己服务器QQ音乐取流：歌曲搜索换vkey出320k全曲，VIP歌也能放"
 }
