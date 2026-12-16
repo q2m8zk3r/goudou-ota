@@ -1,11 +1,11 @@
 {
-  "versionCode": 38,
-  "versionName": "3.35",
-  "url": "http://8.217.91.79:8099/gd-3.35.apk",
+  "versionCode": 39,
+  "versionName": "3.36",
+  "url": "http://8.217.91.79:8099/gd-3.36.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.35.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.35.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.35.apk"
+    "http://8.217.91.79:8099/gd-3.36.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.36.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.36.apk"
   ],
-  "notes": "起播提速：多路音源并发竞速（约2秒出声）；修错歌/死链缓存"
+  "notes": "接入 musicjx 解析（会员歌全曲直链），并发起播再快一档"
 }
