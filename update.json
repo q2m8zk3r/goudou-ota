@@ -1,11 +1,11 @@
 {
-  "versionCode": 53,
-  "versionName": "3.50",
-  "url": "http://8.217.91.79:8099/gd-3.50.apk",
+  "versionCode": 54,
+  "versionName": "3.51",
+  "url": "http://8.217.91.79:8099/gd-3.51.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.50.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.50.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.50.apk"
+    "http://8.217.91.79:8099/gd-3.51.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.51.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.51.apk"
   ],
-  "notes": "首页去杂乱：删平台chips与三段tab，一页到底分节；左上角改『我的』入口、队列按钮进迷你条；播放队列/自建歌单支持长按拖动排序"
+  "notes": "搜索页：最近搜索记录、歌曲介绍（电影主题曲等）、热榜排序；状态栏适配修复；首页加搜索入口和四个快捷磁贴；歌手页显示介绍与更多版本"
 }
