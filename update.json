@@ -1,11 +1,11 @@
 {
-  "versionCode": 40,
-  "versionName": "3.37",
-  "url": "http://8.217.91.79:8099/gd-3.37.apk",
+  "versionCode": 41,
+  "versionName": "3.38",
+  "url": "http://8.217.91.79:8099/gd-3.38.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.37.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.37.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.37.apk"
+    "http://8.217.91.79:8099/gd-3.38.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.38.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.38.apk"
   ],
-  "notes": "新增音质选择（标准128k/优先320k无损），下载同步生效"
+  "notes": "起播再提速：直链落盘缓存6小时+列表/下一首后台预解析，点开就响"
 }
