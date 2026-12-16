@@ -1,11 +1,11 @@
 {
-  "versionCode": 56,
-  "versionName": "3.53",
-  "url": "http://8.217.91.79:8099/gd-3.53.apk",
+  "versionCode": 57,
+  "versionName": "3.54",
+  "url": "http://8.217.91.79:8099/gd-3.54.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.53.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.53.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.53.apk"
+    "http://8.217.91.79:8099/gd-3.54.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.54.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.54.apk"
   ],
-  "notes": "起播提速：服务器已缓存的歌直接吃本地直链（列表接口带文件，零请求秒开）；QQ 取流修双 mid 路径，播完一首不再卡下一首；探针超时 15s 降到 6s"
+  "notes": "歌手页重做（网易云式渐变头/圆头像/下划线 tab）；服务器没缓存的歌手也实时拉曲目，边听边入库；搜索加平台分类按钮（默认网易云）+ 每页20首翻页；加载改成 iOS 菊花"
 }
