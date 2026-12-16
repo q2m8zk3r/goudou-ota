@@ -1,11 +1,11 @@
 {
-  "versionCode": 50,
-  "versionName": "3.47",
-  "url": "http://8.217.91.79:8099/gd-3.47.apk",
+  "versionCode": 51,
+  "versionName": "3.48",
+  "url": "http://8.217.91.79:8099/gd-3.48.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.47.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.47.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.47.apk"
+    "http://8.217.91.79:8099/gd-3.48.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.48.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.48.apk"
   ],
-  "notes": "服务器缓存直连（听过的歌自动落盘，播放/下载秒开）；歌手页；音源面板修好；周杰伦全量补齐"
+  "notes": "通知栏播放控制；四栏导航（首页/搜索/资料库/我的）；新增搜索页与歌手/专辑浏览；音源面板宽度修复"
 }
