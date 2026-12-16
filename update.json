@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "3.41",
-  "url": "http://8.217.91.79:8099/gd-3.41.apk",
+  "versionCode": 45,
+  "versionName": "3.42",
+  "url": "http://8.217.91.79:8099/gd-3.42.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.41.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.41.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.41.apk"
+    "http://8.217.91.79:8099/gd-3.42.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.42.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.42.apk"
   ],
-  "notes": "搜索加QQ曲库并显示各库条数，QQ条目显示QQ标签"
+  "notes": "QQ接口改走8099端口，搜索显示各库条数与错误原因"
 }
