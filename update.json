@@ -1,11 +1,11 @@
 {
-  "versionCode": 59,
-  "versionName": "3.56",
-  "url": "http://8.217.91.79:8099/gd-3.56.apk",
+  "versionCode": 60,
+  "versionName": "3.57",
+  "url": "http://8.217.91.79:8099/gd-3.57.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.56.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.56.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.56.apk"
+    "http://8.217.91.79:8099/gd-3.57.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.57.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.57.apk"
   ],
-  "notes": "默认白色皮肤；设置里新增暗黑模式开关，点了才变 Spotify 暗色"
+  "notes": "除播放页外全量按 Spotify 重写：首页改用自家服务器曲库（热门歌曲/热门歌手/新入库/我的歌单）；歌手页真实头像+简介+默认热度排序；资料库/我的/搜索/设置/歌单/专辑/歌手列表/歌曲列表全部重做"
 }
