@@ -1,11 +1,11 @@
 {
-  "versionCode": 64,
-  "versionName": "3.61",
-  "url": "http://8.217.91.79:8099/gd-3.61.apk",
+  "versionCode": 65,
+  "versionName": "3.62",
+  "url": "http://8.217.91.79:8099/gd-3.62.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.61.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.61.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.61.apk"
+    "http://8.217.91.79:8099/gd-3.62.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.62.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.62.apk"
   ],
-  "notes": "歌手页重写为网易云版式：沉浸式状态栏、大图+粉丝、歌曲/专辑tab、播放全部、默认30首下滑加载更多、陈雪凝补歌"
+  "notes": "新增导入外部歌单（链接/文字/图片/本地）；支持酷狗歌单；补赵雷、邓紫棋歌曲"
 }
