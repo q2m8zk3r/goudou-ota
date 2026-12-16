@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "3.40",
-  "url": "http://8.217.91.79:8099/gd-3.40.apk",
+  "versionCode": 44,
+  "versionName": "3.41",
+  "url": "http://8.217.91.79:8099/gd-3.41.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.40.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.40.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.40.apk"
+    "http://8.217.91.79:8099/gd-3.41.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.41.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.41.apk"
   ],
-  "notes": "搜索接QQ曲库原唱优先；VIP歌走服务器QQ取流，不再卡试听"
+  "notes": "搜索加QQ曲库并显示各库条数，QQ条目显示QQ标签"
 }
