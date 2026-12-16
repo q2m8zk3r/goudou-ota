@@ -1,11 +1,11 @@
 {
-  "versionCode": 60,
-  "versionName": "3.57",
-  "url": "http://8.217.91.79:8099/gd-3.57.apk",
+  "versionCode": 61,
+  "versionName": "3.58",
+  "url": "http://8.217.91.79:8099/gd-3.58.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.57.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.57.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.57.apk"
+    "http://8.217.91.79:8099/gd-3.58.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.58.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.58.apk"
   ],
-  "notes": "除播放页外全量按 Spotify 重写：首页改用自家服务器曲库（热门歌曲/热门歌手/新入库/我的歌单）；歌手页真实头像+简介+默认热度排序；资料库/我的/搜索/设置/歌单/专辑/歌手列表/歌曲列表全部重做"
+  "notes": "通知栏媒体卡片重做（真封面/三键/进度，对齐网易云）；首页专辑封面与歌手头像接入服务器扒下来的 QQ/网易图；搜索网易结果补全专辑封面"
 }
