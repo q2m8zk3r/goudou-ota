@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "3.44",
-  "url": "http://8.217.91.79:8099/gd-3.44.apk",
+  "versionCode": 48,
+  "versionName": "3.45",
+  "url": "http://8.217.91.79:8099/gd-3.45.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.44.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.44.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.44.apk"
+    "http://8.217.91.79:8099/gd-3.45.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.45.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.45.apk"
   ],
-  "notes": "音源面板改用统一底部面板修显示异常；新增QQ音乐优先/咪咕优先"
+  "notes": "QQ曲库搜索翻页吃满600首；QQ歌曲支持下载与歌词"
 }
