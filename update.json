@@ -1,11 +1,11 @@
 {
-  "versionCode": 61,
-  "versionName": "3.58",
-  "url": "http://8.217.91.79:8099/gd-3.58.apk",
+  "versionCode": 62,
+  "versionName": "3.59",
+  "url": "http://8.217.91.79:8099/gd-3.59.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.58.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.58.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.58.apk"
+    "http://8.217.91.79:8099/gd-3.59.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.59.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.59.apk"
   ],
-  "notes": "通知栏媒体卡片重做（真封面/三键/进度，对齐网易云）；首页专辑封面与歌手头像接入服务器扒下来的 QQ/网易图；搜索网易结果补全专辑封面"
+  "notes": "去掉标题栏红色圆头像；所有专辑封面/歌手头像/歌单封面改走自家服务器 /img 缓存接口（服务器先下好缓存再发给 APP）"
 }
