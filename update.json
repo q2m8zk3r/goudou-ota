@@ -1,11 +1,11 @@
 {
-  "versionCode": 74,
-  "versionName": "3.71",
-  "url": "http://8.217.91.79:8099/gd-3.71.apk",
+  "versionCode": 75,
+  "versionName": "3.72",
+  "url": "http://8.217.91.79:8099/gd-3.72.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.71.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.71.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.71.apk"
+    "http://8.217.91.79:8099/gd-3.72.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.72.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.72.apk"
   ],
-  "notes": "心动模式全面接入服务端推荐算法：酷狗/网易喜欢歌单+播放历史画像、QQ曲库相似歌手补歌、抖音式实时反馈(完播/秒切/喜欢/关注)、长尾探索与多样性打散；修复顺序播放模式到队尾停止"
+  "notes": "心动模式真·无限流：队列剩8首自动续下一批(按mid+歌名歌手去重不重复)、按算法顺序顺序播放不再随机；服务端升级字节式多路召回(缓存/口味歌手/合作相似歌手/长尾探索)+多目标排序(完播率·热榜·反馈)+探索穿插重排+近2小时秒切实时降权；心动页删除=不感兴趣永久冷却"
 }
