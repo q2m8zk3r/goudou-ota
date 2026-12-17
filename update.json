@@ -1,11 +1,11 @@
 {
-  "versionCode": 68,
-  "versionName": "3.65",
-  "url": "http://8.217.91.79:8099/gd-3.65.apk",
+  "versionCode": 69,
+  "versionName": "3.66",
+  "url": "http://8.217.91.79:8099/gd-3.66.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.65.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.65.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.65.apk"
+    "http://8.217.91.79:8099/gd-3.66.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.66.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.66.apk"
   ],
-  "notes": "选音源抽屉每行并行真测；未匹配的行点了不再误播；苟豆音乐匹配收紧时长防错配"
+  "notes": "播放页新增切歌动画：旧唱片左滑出、新唱片右滑入（带封面预载与标题淡入）"
 }
