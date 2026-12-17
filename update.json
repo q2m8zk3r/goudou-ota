@@ -1,11 +1,11 @@
 {
-  "versionCode": 76,
-  "versionName": "3.73",
-  "url": "http://8.217.91.79:8099/gd-3.73.apk",
+  "versionCode": 77,
+  "versionName": "3.74",
+  "url": "http://8.217.91.79:8099/gd-3.74.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.73.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.73.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.73.apk"
+    "http://8.217.91.79:8099/gd-3.74.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.74.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.74.apk"
   ],
-  "notes": "心动模式接入抖音式曝光日志与连切保护：服务端记录每台设备曝光过的歌/歌手，90分钟内不重复、3小时内同歌手限流、冷启动新歌扶持；连续秒切3首自动切保守模式只推最稳口味；队列余量12首即续杯；加下一首播放=点赞反馈"
+  "notes": "修复心动模式在老机型卡死不放歌：乐视1S解码器在播完切歌瞬间崩溃导致全源报-38；3.74切歌延后300ms释放再起播、去掉reset直接release、-38连续报错自动退避重连当前歌不再乱跳浪费队列；服务端自动避开近30分钟报错风暴歌曲"
 }
