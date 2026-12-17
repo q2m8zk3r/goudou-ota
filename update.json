@@ -1,11 +1,11 @@
 {
-  "versionCode": 77,
-  "versionName": "3.74",
-  "url": "http://8.217.91.79:8099/gd-3.74.apk",
+  "versionCode": 78,
+  "versionName": "3.75",
+  "url": "http://8.217.91.79:8099/gd-3.75.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.74.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.74.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.74.apk"
+    "http://8.217.91.79:8099/gd-3.75.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.75.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.75.apk"
   ],
-  "notes": "修复心动模式在老机型卡死不放歌：乐视1S解码器在播完切歌瞬间崩溃导致全源报-38；3.74切歌延后300ms释放再起播、去掉reset直接release、-38连续报错自动退避重连当前歌不再乱跳浪费队列；服务端自动避开近30分钟报错风暴歌曲"
+  "notes": "修复心动模式/自动切歌卡住不放：准备阶段不再查询播放器进度（乐视1S等老机型会触发 -38 解码报错），连续报错退避重连更稳"
 }
