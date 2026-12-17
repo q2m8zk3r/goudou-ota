@@ -1,11 +1,11 @@
 {
-  "versionCode": 78,
-  "versionName": "3.75",
-  "url": "http://8.217.91.79:8099/gd-3.75.apk",
+  "versionCode": 79,
+  "versionName": "3.76",
+  "url": "http://8.217.91.79:8099/gd-3.76.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.75.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.75.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.75.apk"
+    "http://8.217.91.79:8099/gd-3.76.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.76.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.76.apk"
   ],
-  "notes": "修复心动模式/自动切歌卡住不放：准备阶段不再查询播放器进度（乐视1S等老机型会触发 -38 解码报错），连续报错退避重连更稳"
+  "notes": "心动模式候选池并入网易云曲库：按口味歌手拉网易云 hotSongs/搜索，QQ+网易云混排穿插（约 1/4），客户端支持 pf=netease 走网易云 VIP 解析"
 }
