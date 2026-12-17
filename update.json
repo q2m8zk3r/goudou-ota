@@ -1,11 +1,11 @@
 {
-  "versionCode": 75,
-  "versionName": "3.72",
-  "url": "http://8.217.91.79:8099/gd-3.72.apk",
+  "versionCode": 76,
+  "versionName": "3.73",
+  "url": "http://8.217.91.79:8099/gd-3.73.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.72.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.72.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.72.apk"
+    "http://8.217.91.79:8099/gd-3.73.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.73.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.73.apk"
   ],
-  "notes": "心动模式真·无限流：队列剩8首自动续下一批(按mid+歌名歌手去重不重复)、按算法顺序顺序播放不再随机；服务端升级字节式多路召回(缓存/口味歌手/合作相似歌手/长尾探索)+多目标排序(完播率·热榜·反馈)+探索穿插重排+近2小时秒切实时降权；心动页删除=不感兴趣永久冷却"
+  "notes": "心动模式接入抖音式曝光日志与连切保护：服务端记录每台设备曝光过的歌/歌手，90分钟内不重复、3小时内同歌手限流、冷启动新歌扶持；连续秒切3首自动切保守模式只推最稳口味；队列余量12首即续杯；加下一首播放=点赞反馈"
 }
