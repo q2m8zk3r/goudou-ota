@@ -1,11 +1,11 @@
 {
-  "versionCode": 70,
-  "versionName": "3.67",
-  "url": "http://8.217.91.79:8099/gd-3.67.apk",
+  "versionCode": 71,
+  "versionName": "3.68",
+  "url": "http://8.217.91.79:8099/gd-3.68.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.67.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.67.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.67.apk"
+    "http://8.217.91.79:8099/gd-3.68.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.68.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.68.apk"
   ],
-  "notes": "修复部分缓存的歌显示可播放但起播报错：扩大服务器并发队列、缓存直链失败自动换 QQ CDN 直链/其它源兜底；上报播放错误日志"
+  "notes": "首页新增「心动模式」：按网易云心动页复刻的全屏黑胶推荐页（黑胶唱机+封面、在听人数胶囊、歌名/歌手/关注、心形/队列/更多、进度条+音质、上一首/播放/下一首）；点首页红色心动横幅进入，按你喜欢的歌+常听歌手持续推荐、无限连播，支持换一批；「关注」和心意收藏本地保存"
 }
