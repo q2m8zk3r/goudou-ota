@@ -1,11 +1,11 @@
 {
-  "versionCode": 69,
-  "versionName": "3.66",
-  "url": "http://8.217.91.79:8099/gd-3.66.apk",
+  "versionCode": 70,
+  "versionName": "3.67",
+  "url": "http://8.217.91.79:8099/gd-3.67.apk",
   "mirrors": [
-    "http://8.217.91.79:8099/gd-3.66.apk",
-    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.66.apk",
-    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.66.apk"
+    "http://8.217.91.79:8099/gd-3.67.apk",
+    "https://cdn.jsdelivr.net/gh/q2m8zk3r/goudou-ota@main/gd-3.67.apk",
+    "https://ghfast.top/https://github.com/q2m8zk3r/goudou-ota/raw/main/gd-3.67.apk"
   ],
-  "notes": "播放页新增切歌动画：旧唱片左滑出、新唱片右滑入（带封面预载与标题淡入）"
+  "notes": "修复部分缓存的歌显示可播放但起播报错：扩大服务器并发队列、缓存直链失败自动换 QQ CDN 直链/其它源兜底；上报播放错误日志"
 }
